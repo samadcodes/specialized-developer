@@ -1,6 +1,9 @@
-# specialized-developer personal memory — gitignored intentionally.
+# specialized-dev personal memory — gitignored intentionally.
 # Each developer builds their own knowledge of the codebase.
 
-.specialized-developer/memory/
-.specialized-developer/sessions/
+# Uncomment the following lines to ignore local memory and sessions directories
+#.specialized-developer/memory/
+#.specialized-developer/sessions/
+
+# Local, machine-specific Claude Code settings — never shared.
 .specialized-developer/.claude/
