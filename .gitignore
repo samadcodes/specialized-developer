@@ -1,0 +1,6 @@
+# specialized-developer personal memory — gitignored intentionally.
+# Each developer builds their own knowledge of the codebase.
+
+.specialized-developer/memory/
+.specialized-developer/sessions/
+.specialized-developer/.claude/
